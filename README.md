@@ -20,7 +20,7 @@ What it can do
 
 Getting started
 
-Download Vchat-Public.exe from Releases and run it. The first launch downloads the engine and a model (a few GB), so give it some time. After that, chatting works offline.
+Download Vchat.exe from Releases and run it. The first launch downloads the engine and a model (a few GB), so give it some time. After that, chatting works offline.
 
 Windows may warn you because the app isn't code-signed.
 
