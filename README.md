@@ -13,7 +13,6 @@ It checks your RAM and graphics card, picks a model that fits, and runs it local
 What it can do
 
 • Chat in Arabic, English and other languages
-• Talk to it with your voice
 • Preview simple websites it writes for you
 • Read and edit files in a folder you choose (it asks first)
 
